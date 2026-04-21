@@ -467,5 +467,5 @@ OPTIONS:
 
 
 
-For detailed documentation, look at README.md at ");
+For detailed documentation, look at README.md at https://github.com/Kodeekk/Jayson");
 }
